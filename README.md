@@ -16,7 +16,7 @@ This repository shows how I set up a low-level Active Directory environment usin
 <h2>Operating Systems Used </h2>
 
 - Windows Server 2022
-- Windows 10 (21H2)
+- Windows 10 (21H2 Gen 2)
 
 <h2>Steps in Creating Resource Group, Virtual Network, and Virtual Machines</h2>
 
